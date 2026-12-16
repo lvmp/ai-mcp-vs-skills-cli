@@ -1,0 +1,14 @@
+{
+  "name": "ai-mcp-vs-skills-cli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Docker-first Java 21 + Spring Boot 3.5 + Node.js lab comparing MCP Servers vs Agent Skills + CLI: Tool Bloat benchmark, surgical read-only MCP Server, and deterministic Tool-Poisoning Security Auditor.",
+  "scripts": {
+    "demo": "node scripts/demo.js",
+    "cli:check": "node scripts/order-cli.js inspect ORD-2026-001",
+    "mcp:test": "node scripts/test-mcp-stdio.js",
+    "benchmark": "node scripts/benchmark-mcp-vs-cli.js",
+    "audit:mcp": "node scripts/mcp-security-auditor.js"
+  }
+}
